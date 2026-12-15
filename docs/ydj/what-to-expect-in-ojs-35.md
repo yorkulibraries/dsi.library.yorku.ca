@@ -2,15 +2,15 @@
 
 !!! info
 
-	**Last updated**: July 28, 2026
+	**Last updated**: December 15, 2026 for OJS 3.5.0-7
 
 This document is designed to help you navigate changes to your journal's OJS site that come with the upgrade to OJS 3.5. Most YDJ journals are upgrading from OJS 3.3 so this document also covers some changes that came with OJS 3.4.
 
 These include new features and significant changes to existing features, as well as minor tweaks you should be aware of.
 
-!!! warning ""
+!!! info ""
 	
-	Because of serious problems with the implementation, YDJ has chosen not to implement one of the features of 3.5 ([Manage and Track Editorial Board History](https://docs.pkp.sfu.ca/learning-ojs/about-ojs/en/#editorial-board)) and will instead recreate the Editorial Teams page from 3.3/3.4. The problems with this feature and the details of the work-around are detailed later in this document.
+	YDJ initially implemented a custom fix that disabled the new Editorial Masthead in OJS 3.5 and recreated the Editorial Teams page from previous versions. As of 3.5.0-6, the Editorial Masthead is now optional and turned off by default. When YDJ applied that upgrade to our journals, we removed our custom fix. See [Optional Editorial Masthead](#optional-editorial-masthead) for more info.
 
 You can view the official documentation from PKP at:
 
@@ -118,35 +118,12 @@ In recent versions of OJS, you could only edit publication metadata by unpublish
 
 !!! note
 
-	Direct edits should only be used for minor, exceptional metadata edits. Republishing an article or creating a new version triggers the dissemination of metadata through OAI-PMH. This means that indexers and harvesters will be alerted to the changes and should update their indexing. If you edit metadata directly without republishing or creating a new version, the updated metadata will not be disseminated.
+	Direct edits should only be used for minor, exceptional metadata edits. Republishing an article or creating a new version triggers the dissemination of metadata through OAI-PMH. This means that indexers and harvesters will be alerted to the changes and should update their indexing. If you edit metadata directly without republishing or creating a new version, the updated metadata will not be disseminated. See [Editing an article after publication](submissions#editing-an-article-after-publication) for more information.
 
-## Alternative implementation to Editorial Masthead for YDJ
+## Optional Editorial Masthead
 
-Instead of using the default configuration for the Editorial Masthead in OJS 3.5, YDJ is taking another route that more closely resembles the Editorial Team page from OJS 3.3/3.4.
+OJS 3.5 introduces an automatically-generated Editorial Masthead page as an alternative to the previous Editorial Teams page. Whereas Editorial Teams took its content from a free-text field in the journal settings (Settings > Journal > Masthead), Editorial Masthead is automatically populated by a list of OJS users with specified roles in the journal. Read more about the Editorial Masthead in [Learning OJS 3.5 for Journal Managers](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/get-started#masthead).
 
-### Configuration of Editorial Team page in 3.5
+YDJ turns the Editorial Masthead off by default. You can toggle it via Settings > Website > Appearance > Editorial Masthead. When active, all users with Editor roles in the journal are listed. You can also select an option to list all peer reviewers from the previous year. You can prevent roles from appearing in the Masthead by editing each role's settings in Users & Roles > Roles (the Masthead must be turned on for "Consider role in masthead list" to show up in the Role Options); you can also override appearance in the Mastehead at the level of individual users.
 
-YDJ has recreated the Editorial Team page from previous versions of OJS, which will appear under the About menu on the journal's front end. The Editorial Masthead and Editorial History pages that OJS 3.5 generates by default will _not_ appear on your journal's site.
-
-You can continue to edit this page via Journal settings > Masthead. The data entry field is now called Editorial History instead of Editorial Team, but otherwise functions identically.
-
-If your journal has moved or removed the Editorial Team page, YDJ will review your current configuration and will attempt to recreate it as closely as possible during the upgrade.
-
-### Rational for YDJ configuration
-
-In OJS 3.3 and 3.4, there is a simple, default page called Editorial Team. The content of this page is populated by the free text Editorial Team field, found in Journal settings > Masthead.
-
-3.5 takes a radically different approach: there's now an Editorial Masthead page that draws directly from the journal's User Roles. The page is automatically populated by a list of Editors and Reviewers. Although it is possible to toggle the appearance of Editorial roles on this page, it is impossible to do so for Reviewers. That means every peer reviewer will be listed on this page, and this cannot be disabled.
-
-Default implementation in 3.5 presumes that:
-
-- all User accounts and Roles perfectly match the journal's organizational structure,
-- every journal has added and removed editors on a timely basis,
-- all reviews have taken place within the system, and
-- reviewers want to or even should be identified.
-
-Although guided by a desire to increase editorial transparency and journal reputation, the presumptions about most journals' actual operations are unfair and incorrect. Not every journal uses OJS "by the book" - in fact, YDJ has long promoted the flexibility of OJS to adapt to different journals' organizational structure and workflows. Significant labour would be required to revise many journals' User accounts and Roles in OJS to conform with the reality on the ground.
-
-Furthermore, the automatic exposure of Reviewers' names is a breach of privacy and raises concerns for the anonymity of peer reviews. There is a myriad of reasons a peer reviewer may not wish to be publicly identified on a journal's website. In a journal with few articles, publishing the names of peer reviewers may make it easy to surmise the identity of the reviewers of specific articles.
-
-It appears that several library publishers and journal editors share YDJ's concerns about the implementation of the Editorial Masthead page.
+YDJ advises caution to journals considering using the Editorial Masthead, especially for peer reviewers who have not consented to be publicly listed. For the Editorial Masthead, journals who use this function must be assiduous and timely in updating roles for editorial users. Editors and other journal staff cannot be listed here unless they have OJS user accounts.

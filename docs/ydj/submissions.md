@@ -96,7 +96,7 @@ If you need to edit a submission after creating and saving it in QuickSubmit, yo
 Once you find the submission in the proper queue, you can edit it. To edit the submissions:
 
 1.  Click **View** to the right of the submission entry in the queue
-2.  Select the appropriate tabs under "Publication" to edit the submission metadata, [upload or change the galley file](#adding-and-replacing-galleys), [change the section](#changing-the-section-of-a-submission), or assign it to an issue
+2.  Select the appropriate tabs under "Publication" to edit the submission metadata, [upload or change the galley file](#adding-and-replacing-galleys), [change the section](#changing-the-section-of-an-article), or assign it to an issue
 3.  Click **Save** at the bottom of the screen after making any changes.
 
 ## Adding and replacing galleys
@@ -126,7 +126,7 @@ To upload a galley for an submission:
 
 ### Replacing a galley
 
-If the submission has already been published, you will need to [create a new version](#editing-a-submission-after-publication) in order to replace the galley. Replacing the galley constitutes a major change and requires a new version.
+If the submission has already been published, you will need to [create a new version](#editing-an-article-after-publication) in order to replace the galley. Replacing the galley constitutes a major change and requires a new version.
 
 1.  Open the submission and then click on the **Galleys** tab
 2.  Click the blue arrow next to the galley label and click **Change File**
