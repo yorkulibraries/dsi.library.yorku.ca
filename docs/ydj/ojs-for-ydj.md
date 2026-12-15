@@ -20,11 +20,12 @@ This guide has been created by Digital Publishing Librarian Tomasz Mrozewski. An
 
 ## Contents
 - [The OJS site](ojs-site)
-- [Submissions](submissions)
+- [Articles & Submissions](submissions)
 - [Issues](issues)
 - [Alternative publication models](alternative-publication-models)
 - [DOIs](dois)
 - [Metrics](metrics)
 - [Accessibility](accessibility)
 - [Getting started with indexing](getting-started-with-indexing.md)
+- [Retraction, removal, and correction of published content](retractions)
 - [Configuring subscription settings](configuring-subscription-settings)
