@@ -2,22 +2,28 @@
 
 !!! info
 
-    **Last updated:** November 29, 2026 for OJS 3.5
+    **Last updated:** December 14, 2026 for OJS 3.5.0-6
 
-"Article" refers generically to any item that is published or slated for publication in an issue. It may be a peer-reviewed article, a review, an editorial, or other. There several terms that refer to specific aspects of articles in OJS:
+**Article** refers generically to any item that is published or slated for publication in an issue. It may be a peer-reviewed article, a review, an editorial, or other.
 
-**Submission** and **Publication**: "Submission" refers to adding new content OJS via the submission workflow or QuickSubmit, and information associated with the editorial process. Articles are tracked by their submission IDs in the editorial queues in the OJS dashboard. Submission IDs are also unique identifiers in the URL for the metadata/landing pages of published articles (e.g., https://tnm.journals.yorku.ca/index.php/default/en/article/view/1409; 1409 is the submission ID). If you request help with a specific article in YDJ, you should use the submission ID to identify it. "Publication" this refers to information pertaining to the publication of an article, including the issue assignment, the version, and the galley file. There is a publication ID that appears in the URL of published article galleys (e.g., https://tnm.journals.yorku.ca/index.php/default/en/article/view/1409/1361; 1361 is the publication ID). The publication ID is generally less useful than the submission ID for editorial purposes. Title and contributor metadata are used in both the submission workflows and by publications.
+**Submission** refers to adding new content OJS via the submission workflow or QuickSubmit, and information associated with the editorial process. Articles are tracked by their submission IDs in the editorial queues in the OJS dashboard. Submission IDs are also unique identifiers in the URL for the metadata/landing pages of published articles (e.g., https://tnm.journals.yorku.ca/index.php/default/en/article/view/1409; 1409 is the submission ID). If you request help with a specific article in YDJ, you should use the submission ID to identify it.
 
-This guide may use the terms "article" and "submission" interchangeably.
+Earlier versions of content in this guide often used "submission" interchangeably with "article."
 
-**Submission file** and **Galley**: "Submission file" refers to the initial manuscript uploaded to OJS via the submission workflow. Subsequent iterations of the submission file during the editorial process are called "files for revision," "revisions," "draft files," or "production ready files," depending on the workflow stage. "Galley" refers to the final version of the article text - fully reviewed and revised, copyedited, and laid out - that is attached to a publication after the completion of the editorial workflow; the galley is the version of article that readers read. Galleys are often uploaded as PDFs. When using the QuickSubmit plugin, the editor skips the submission workflow and goes straight to uploading the galley.
+"Publication" refers to information pertaining to the publication of an article, including the issue assignment, the version, and the galley file. There is a publication ID that appears in the URL of published article galleys (e.g., https://tnm.journals.yorku.ca/index.php/default/en/article/view/1409/1361; 1361 is the publication ID). The publication ID is generally less useful than the submission ID for editorial purposes. Title and contributor metadata are used in both the submission workflows and by publications.
+
+Every publication has a submission, but not every submission has a publication. A submission may have multiple publications if it has multiple published versions.
+
+**Submission file** refers to the initial manuscript uploaded to OJS via the submission workflow. Subsequent iterations of the submission file during the editorial process are called "files for revision," "revisions," "draft files," or "production ready files," depending on the workflow stage.
+
+**Galley** refers to the final version of the article text - fully reviewed and revised, copyedited, and laid out - that is attached to a publication after the completion of the editorial workflow; the galley is the version of article that readers read. Galleys are often uploaded as PDFs. When using the QuickSubmit plugin, the editor skips the submission workflow and goes straight to uploading the galley.
 
 
 ## Using the QuickSubmit Plugin
 
 !!! info
 
-    **Last updated:** November 30, 2026 for OJS 3.5.0-6
+    **Last updated:** December 14, 2026 for OJS 3.5.0-6
 
 QuickSubmit is a tool for uploading submissions that bypasses all stages of the workflow. Use it to upload content that does not require review (such as editorials) or if you conduct your review and editorial workflow outside of OJS. See [Bypassing the editorial workflow in OJS](alternative-publication-models#bypassing-the-editorial-workflow-in-ojs) to learn more about issue publication that does not rely on using OJS' editorial workflow.
 
@@ -97,7 +103,7 @@ Once you find the submission in the proper queue, you can edit it. To edit the s
 
 !!! info
 
-    **Last updated**: November 30 for OJS 3.5.0-6
+    **Last updated:** December 14, 2026 for OJS 3.5.0-6
 
 The galley is the final form of the article – editing, copy edited, and laid out – that is posted to the OJS site for reading. Galleys are usually uploaded as PDFs.
 
@@ -130,22 +136,22 @@ If the submission has already been published, you will need to [create a new ver
 6.  Rename the file if you wish, the click **Continue**
 7.  Click **Complete**
 
-## Changing the section of a submission
+## Changing the section of an article
 
 !!! info
 
-    **Last updated:** November 30, 2026
+    **Last updated:** December 14, 2026 for OJS 3.5.0-6
 
-To change the section to which a submission is assigned:
+To change the section to which an article is assigned:
 
 1.  Open the submission and then click on the **Issues** tab
 2.  Use the drop-down menu under **Section** to change the Section.
 
-## Editing a submission after publication
+## Editing an article after publication
 
 !!! info
 
-    **Last updated:** November 30, 2026 for OJS 3.5.0-6
+    **Last updated:** December 14, 2026 for OJS 3.5.0-6
 
 !!! warning
 
@@ -199,12 +205,13 @@ _Figure 1: a screenshot of the error message that prevents some submissions from
 
 !!! info
 
-    **Last updated:** July 16, 2026 for OJS 3.5
+    **Last updated:** December 14, 2026 for OJS 3.5.0-6
 	
 You may end up with several kinds of unwanted submissions:  
-*  incomplete submissions abandoned by the authors,  
-*  duplicate submissions created in error,  
-*  submissions created for purposes of testing, training, or troubleshooting
+
+* incomplete submissions abandoned by the authors,  
+* duplicate submissions created in error,  
+* submissions created for purposes of testing, training, or troubleshooting
 
 The method of cleaning these up depends on whether the submissions are [complete](#declining-completed-submissions) (have gone through the entire Submission Wizard and are awaiting editorial review) or are [incomplete](#deleting-incomplete-submissions).
 
@@ -256,7 +263,7 @@ Deleted incomplete submissions will be purged from the system.
 
 !!! info
 
-    **Last updated:** December 14, 2026 for OJS 3.5
+    **Last updated:** December 14, 2026 for OJS 3.5.0-6
 
 You can either link an article to a data set in an external repository (such as [Borealis](https://borealisdata.ca/dataverse/york)) or upload it to OJS as a supplementary galley.
 
@@ -288,11 +295,11 @@ Once published, a link to the data set will appear on the submission’s metadat
 
 Figure 1: Once published, a link to the uploaded data set will appear below the link to the Article Text galley.
 
-## Adding DOIs to submission galleys before publication
+## Adding DOIs to galleys before publication
 
 !!! info
 
-    **Last updated:** December 14, 2026 for OJS 3.5
+    **Last updated:** December 14, 2026 for OJS 3.5.0-6
 
 As of OJS 3.4, DOIs can be managed through the **DOIs** page, accessible via the left-hand menu of the dashboard. The list on that page shows every submission which is eligible for a DOI or has had one assigned. Most YDJ journals that recieve DOIs have been configured to automatically assign a DOI to a submission once it has been accepted - see [DOIs](/ydj/dois) for more information about DOI configuration and assignment.
 
@@ -313,7 +320,7 @@ For a reviewer to access their OJS account and peer review requests:
 
 1. Log into the journal's OJS site
 
-    1.  If the user cannot access their account, see (Helping users who cannot access their accounts)[ojs-site#helping-users-who-cannot-access-their-accounts]
+    1.  If the user cannot access their account, see [Helping users who cannot access their accounts](ojs-site#helping-users-who-cannot-access-their-accounts)
 
 2. Once logged in, the first thing they see should be the list of active reviews requiring action; alternatively, they may consult the queues listed under "My Assignments as a Review" in the left-hand menu of the dashboard.
 
