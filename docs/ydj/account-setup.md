@@ -2,7 +2,7 @@
 
 !!! info
 
-    **Last updated:** August 26, 2026
+    **Last updated:** December 15, 2026 for OJS 3.5.0-7
 
 ## How to get an editorial account in OJS 
 
@@ -28,14 +28,14 @@ You have limited access to your account’s roles through the profile. To view a
 
 OJS can send a lot of notifications. Some are important but some may be extraneous. 
 
-To do this, [access your profile (per the instructions above)](#accessing-your-profile) and open the _Notifications_ tab. As an editor, you probably want to keep all the Public Announcements, and Reviewing Events, and Submission Events. However, Statistics Report Summary is not necessary.  
+To do this, [access your profile (per the instructions above)](#accessing-your-profile) and open the _Notifications_ tab. As an editor, you probably want to keep all the Public Announcements, and Reviewing Events, and Submission Events. However, Statistics Report Summary is not necessary.
 
 !!! warning
 
-    If you select “Do not send me an email for these types of notifications,” notifications will only be displayed in OJS. YDJ does not advise using this option.  
+    If you select “Do not send me an email for these types of notifications,” notifications will only be displayed in OJS. Editors should should **not** use this for notifications listed under Submission Events.
 
-## Connecting your ORCID ID  
+## Connecting your ORCID ID
 
-You can connect your [ORCID ID](https://orcid.org/) to your account. This means that anything you author with your account (ie, the Contributor record for the submission is pre-populated with information from your account) or peer review will link to your ORCID ID account.  
+You can connect your [ORCID ID](https://orcid.org/) to your account. This means that anything you author with your account (ie, the Contributor record for the submission is pre-populated with information from your account) or peer review will link to your ORCID ID account.
 
 To do this, [access your profile (per the instructions above)](#accessing-your-profile) and open the _Identity_ tab. Click the button that says _Create or Connect your ORCID ID_. A pop-up window will appear, asking you to log in to your ORCID account to authorize the connection.

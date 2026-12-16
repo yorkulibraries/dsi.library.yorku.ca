@@ -2,9 +2,9 @@
 
 !!! info
 
-    **Last updated:** October 4, 2021
+    **Last updated:** December 15, 2026 for OJS 3.5.0-7
 
-This sections deals with parts of the OJS site that don’t relate directly to issues or submissions. This includes page content and user roles. See also [PKP Docs](https://docs.pkp.sfu.ca/) for the developer’s documentation on how to work with OJS.
+This sections deals with content and presentation on the OJS site that don’t relate directly to issues or submissions. This includes page content and user roles. See also [PKP Docs](https://docs.pkp.sfu.ca/) for the developer’s documentation on how to work with OJS.
 
 ## Understanding the OJS homepage layout (Default Theme)
 
@@ -241,100 +241,114 @@ YDJ cannot customize stylesheets or fix any problems with custom stylesheets tha
 
 !!! info
 
-    **Last updated:** November 22, 2021 for OJS 3.3.0.8
+    **Last updated:** December 15, 2026
 
 You can create custom blocks to appear in the right sidebar by following these steps:
 
-1.  In the back end, go to **Website > Plugins**.
-2.  On the Installed Plugins screen, you should see plugin called **Custom Block Manager** in the Generic Plugins section.
-    1.  If you do not see the Custom Block Manager in that list, [contact YDJ](ydj-contact.md) to have it installed before proceeding.
-3.  Activate the Custom Block Manager by clicking the checkbox beside the plugin description.
-4.  Once activated, click the blue triangle next to the plugin name to see the plugin options.
-5.  Click **Manage Custom Blocks**.
-6.  In the Custom Block Manager window, click **Add Block**.
-7.  Add the **Block Name**, **Content**, and check **Show Name** if desire.
-8.  Click **Save**.
-9.  Go to **Website > Appearance** > **Setup.**
-10.  Activate your custom block by checking the box next to the block name in the Sidebar section.
-11.  Drag the blocks into your preferred order.
-12.  Click **Save.**
+1.  In the back end, go to **Website > Plugins**
+2.  On the Installed Plugins screen, you should see plugin called **Custom Block Manager** in the Generic Plugins section
+    1.  If the checkbox to the right of the plugin name is not checked, check it to activate the plugin
+    2.  If you do not see the Custom Block Manager in that list, [contact YDJ](ydj-contact) to have it installed
+3.  Click the blue triangle next to the plugin name to see the plugin options
+4.  Click **Manage Custom Blocks**
+5.  In the Custom Block Manager window, click **Add Block**
+6.  Add the **Block Name**, **Content**, and check **Show Name** if desired
+7.  Click **Save**
+8.  Go to **Website > Appearance** > **Setup**
+9.  Activate your custom block by checking the box next to the block name in the Sidebar section
+10.  Drag the blocks into your preferred order
+11.  Click **Save**
 
 ## Managing plugins
 
 !!! info
 
-    **Last updated:** October 7, 2021 for OJS 3.3.0.8
+    **Last updated:** December 15, 2026
 
-Plugins provide extra functions in OJS. Some plugins are developed by the PKP community and are available through the OJS administrative interface; others are developed by third parties and must be uploaded manually.
+YDJ installs, activates, and automatically updates most plugins used by YDJ journals. Some plugins require individually configuration by the editors.
 
-### Managing plugins
+To access plugins, go to **Settings** > **Website** > **Plugins**. There are two tabs: Installed Plugins and Plugin Gallery.
 
-You can access your journal’s plugins through the **Plugins** tab on the **Website Settings** page. There, you will find two facets: Installed Plugins and Plugin Gallery.
+**Installed Plugins** lists the plugins that are installed on your system but not necessarily activated. To activate them, click the checkbox to the left of the plugin’s name. Some plugins have settings or function accessible by clicking the blue triangle to the left of the plugin name.
 
-**Installed Plugins** lists the plugins that are installed on your system but not necessarily activated. To activate them, you must click the checkbox to the left of the plugin’s name.
-
-Most of the built-in plugins for OJS are updated when the core OJS software package is updated.
-
-### Installing and updating plugins
-
-The **Plugin Gallery** lists optional plugins that you can install on your system and will also display whether updates are available. Only the OJS administrator can install and update plugins – you will not be able to do this for your own journal, even if you have the Journal Manager user role. If you wish to install or upgrade a plugin, please [contact YDJ](ydj-contact.md).
-
-YDJ has not yet been able to automate the plugin update process for our journals, although we are currently working on this. Therefore, you may sometimes discover that certain plugins (such as [QuickSubmit](submissions#using-the-quicksubmit-plugin) are not available due to an update being required. If this happens, please [contact YDJ](ydj-contact.md).
+**Plugin Gallery** lists plugins available directly through PKP. Only YDJ can install plugins from the Plugin Gallery.  If you wish to install from this list, please [contact YDJ](ydj-contact).
 
 ### Third-party plugins
 
-If you discover third-party plugins you wish to use, [contact YDJ](ydj-contact.md) to discuss installing them. If YDJ has no immediately concerns about security or computing resources, we should be able to install them for you.
+There are third-party plugin developers for OJS. If you discover a third-party plugin you wish to use, [contact YDJ](ydj-contact) to discuss installing it. If YDJ has no immediately concerns about security or computing resources, we should be able to install them for you.
 
-YDJ cannot support the use or maintenance of third-party plugins. In other words: if the plugin doesn’t work with the current version of OJS, or if the plugin doesn’t work as expected, or if you can’t figure out to use the plugin, we will be unable to support you. Additionally, if YDJ discovers that there is a major security concern with the plugin, we may have to unilaterally uninstall it.
+!!! warning
+
+    YDJ cannot support the use or maintenance of third-party plugins. In other words: if the plugin doesn’t work with the current version of OJS, or if the plugin doesn’t work as expected, or if you can’t figure out to use the plugin, we will be unable to support you. Additionally, if YDJ discovers that there is a major security concern with the plugin, we may have to unilaterally uninstall it.
 
 ## Changing user roles
 
 !!! info
 
-   **Last updated:** April 19, 2022 for OJS 3.3.0.10
+    **Last updated:** December 15, 2026 for OJS 3.5.0-7
 
-To change the roles assigned to any user account, including your own:
+You must have the Journal Manager or Journal Editor role in order change user roles. You will note be able to edit YDJ admin accounts.
 
-1.  In the left navigation menu, click **Users & Roles** (under Settings)
-2.  Search or browse to locate the account you wish to edit
-3.  Click the blue triangle to the left of the user name and then click **Edit User**
-4.  In the Edit User window, scroll down to User Roles and check/uncheck the roles as required
-5.  Click **OK** to save your changes.
+Starting in OJS 3.5, journal editors can no longer change user roles directly. Instead, you must invite users to take new roles with the journal.
 
-You must have the Journal Manager or Journal Editor role in order change user roles. However, you will not be able to change the YDJ admin account or certain special accounts created by and for YDJ staff.
+### Adding user roles
+
+To invite a user to a new role:
+
+1.  Go to **Settings** > **Users & Roles** > **Users**
+2.  Under Current Users, search or browse to locate the account you wish to edit
+3.  Click 3 dots to the right of the row for the user, then click **Edit**
+4.  On the STEP 1 page, click **Add Another Role**
+5.  **Select a new role** as appropriate
+6.  Add the **Start Date**
+7.  Select whether the user will appear on the **Journal Masthead** (learn more about the [Editorial Masthead](what-to-expect-in-ojs-35#optional-editorial-masthead))
+8.  Click **Save and Continue**
+9.  On the STEP 2 page, modify the email template if desired and then click **Invite user to the role**
+
+The user has 10 days to respond to the invitation. The invitation will appear at **Settings** > **Users & Roles** > **Users** under the Invitations heading and will disappear once the invitation is accepted or expires. At time of writing, journal editors and managers receive no notification if an invtation is accepted.
+
+### Removing user rolves
+
+To remove a role from a user, follow steps 1-3 from [Adding user roles](#adding-user-roles), then click **Remove Role** to the right of the row for that role. Removing a role does not require an invitation but users will recieve email notification when a role has been removed from their account.
+
+!!! warning
+
+    You cannot remove a user's only role. This may complicate things if you want to change the role of a user who only has one (e.g., you wish to remove the Journal Editor role from an account with no other role): you must invite the user to a new role _before_ removing the old role.
+
+    If the User does not accept the invitation, you can either Disable the account or Remove it. In cases where you do not want to do this, you can [contact YDJ](ydj-contact) for assistance.
 
 ## Reviewing user roles
 
 !!! info
 
-    **Last updated:** April 19, 2022 for OJS 3.3.0.10
+    **Last updated:** December 15, 2026 for OJS 3.5.0-7
 
-Certain [user roles](https://docs.pkp.sfu.ca/learning-ojs/en/users-and-roles) in OJS grant permissions to make major changes to the OJS site or to publish and unpublish content. **Journal Manager**, **Journal Editor**, and **Production Editor** are the roles with the most permissions to make changes to the site and content. **Section Editor** and **Guest Editor** may also affect site content to a less degree.
+Certain [user roles](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/users) in OJS grant permissions to make major changes to the OJS site or to publish and unpublish content. **Journal Manager**, **Journal Editor**, and **Production Editor** are the roles with the most permissions to make changes to the site and content. **Section Editor** and **Guest Editor** may also affect site content to a less degree.
 
-For security’s sake, it is important to make sure that users do not retain these roles if they no longer occupy editorial positions for your journal. You should ensure that only current editorial staff for your journal have these roles in OJS. YDJ recommends that you periodically review which users have these editorial roles, and update those users’ accounts as required.
+For security’s sake, you should remove editorial roles from users who no longer occupy those roles. Only current editorial staff for your journal have these roles. YDJ recommends that you periodically review which users have these editorial roles, and update those users’ accounts as required.
 
 You must have the Journal Manager or Journal Editor role to view user accounts.
 
 To review all user accounts that have a particular role:
 
-1.  In the left-hand navigation menu, click **Users & Roles** under _Settings_
-2.  Click the **Search** button
-3.  Use the drop-down menu to select the role you wish to review (the default is _All Roles_)
-4.  Leave the text box blank and click **Search.**
+1.  Go to **Settings** > **Users & Roles** > **Users**
+2.  In the search box next to the Current Users heading, type all or part of the role you wish to review (e.g., "Journal Editor" or "editor") and hit `enter` or click the search icon
 
-You will now see a list of all user accounts that have this this role assigned. You can now [update user roles](#changing-user-roles) as required.
+You will now see a list of all user accounts that have these role assigned. You can now [update user roles](#changing-user-roles) as required.
 
-**Note:** YDJ maintains an admin account for all journals, which is required for hosting. Periodically, YDJ will create additional accounts for troubleshooting or for special projects – we will generally inform you if this is required and will usually use descriptive usernames to identify these accounts.. We also have a policy of periodically reviewing and, if necessary, removing YDJ staff accounts. If you see any accounts that should not have editorial privileges for your journal, you should update them accordingly.
+!!! info
+
+    YDJ maintains an admin account for all journals, which is required for hosting. Periodically, YDJ will create additional accounts for troubleshooting or for special projects – we will generally inform you if this is required and will usually use descriptive usernames to identify these accounts.. We also have a policy of periodically reviewing and, if necessary, removing YDJ staff accounts. If you see any accounts that should not have editorial privileges for your journal, you should update them accordingly.
 
 ## Adding sections
 
 !!! info
 
-    **Last updated:** August 18, 2022 for OJS 3.3.0.11
+    **Last updated:** December 15, 2026 for OJS 3.5.0-7
 
 To add a new section to your journal:
 
-1.  Go to **Journal Settings > Sections**
+1.  Go to **Settings** > **Journal** > Sections**
 2.  Click **Create Section**
 3.  Add the **Section Title** and **Abbreviation**
 4.  You may add a **Section Policy** if you wish.
@@ -349,14 +363,14 @@ The new section will now be available during the appropriate submission workflow
 
 !!! info
 
-    **Last updated**: May 2, 2025 for OJS 3.3 and 3.4
+    **Last updated**: December 15, 2026 for OJS 3.5.0-7
 
-The Category feature is best used as a browsing tool for readers that is distinct from Issues and Sections. It should be used in conjunction with the Browse Block or with navigation menu items.
+The Category feature is best used as a browsing tool, distinct from Issues and Sections. It should be used in conjunction with the Browse Block in the sidebar, and you can create links to Categories in the Navigation Menu.
 
 When you create a Category, you do two things:
 
-1.  You create a page for that Category, which includes a list of all articles assigned to it, as well as an optional description and cover image. (Example: [Category browse page](https://jat.journals.yorku.ca/index.php/default/catalog/category/parent1))
-2.  You add a field to the submission’s metadata page, which links to the Category page. (Example: [submission metadata page](https://jat.journals.yorku.ca/index.php/default/article/view/97))
+1.  You create a page for that Category, which includes a list of all articles assigned to it, as well as an optional description and cover image.
+2.  You add a field to the submission’s metadata page, which links to the Category page.
 
 You can also nest Categories one level using Parent Category. Both the Parent Category and the nested Category will receive their own pages. The Parent Category page will link both to the submissions assigned to it and to the pages for the nested Categories.
 
@@ -364,23 +378,27 @@ Unlike sections, Categories do not appear in an issue’s table of contents and 
 
 ### Creating Categories
 
-Create and edit Categories at **Journal Settings > Categories**.
+Create and edit Categories at **Journal Settings** > **Categories**.
 
 ### Assigning submissions to Categories
 
-If your journal has created any Categories, they will appear in the submission process for authors as well as in the QuickSubmit form. You can also edit the Category assignment in a submission’s **Publication > Issue** tab.
+If your journal has created any Categories, they will appear in the submission process for authors as well as in the QuickSubmit form. You can also edit the Category assignment in a submission’s Issue tab.
 
 ### Making Categories discoverable
 
-Categories should be used in conjunction with the Browse Block, which can be activated at **Website Settings > Appearance > Setup > Sidebar**. This sidebar block will automatically update as Categories are added, removed, or nested.
+Categories should be used with the Browse Block, which can be activated at **Website Settings > Appearance > Setup > Sidebar**. This sidebar block will automatically update as Categories are added, removed, or nested.
 
-You may also also wish to manually create [Navigation Menu Items](ojs-site#navigation-menus) for your Categories. However, these will not automatically update as Categories are added, removed, or nested.
+You can also manually create [Navigation Menu Items](ojs-site#navigation-menus) for your Categories. However, these will not automatically update as Categories are added, removed, or nested.
 
 ## Enabling and disabling notifications
 
 !!! info
 
-    **Last updated**: November 9, 2022 for OJS 3.3.0.13
+    **Last updated**: Decembref 15, 2026 for OJS 3.5.0-7
+
+!!! warning
+
+    If you select “Do not send me an email for these types of notifications,” notifications will only be displayed in OJS. Editors should should **not** use this for notifications listed under Submission Events.
 
 OJS makes several automatic notifications available to users. These notifications may be email and will also appear in the notifications section of the journal dashboard for logged-in users. Some user accounts are automatically enrolled for specific notifications based on their role – for example, journal editors are automatically enrolled for email notifications about editorial statistics.
 
@@ -399,7 +417,7 @@ At present, it does not appear to be possible for journal managers or editors to
 
 !!! info
 
-    **Last updated:** August 26, 2026 for OJS 3.5.
+    **Last updated:** August 26, 2026 for OJS 3.5.0-7
 
 Users often ask for help accessing their account. This is especially true for users who log in only rarely (such as authors and reviewers) who either forget their passwords or forget which email account they used. Note: it not possible for Journal Editors, Journal Managers, or YDJ to access or reset account passwords.
 
