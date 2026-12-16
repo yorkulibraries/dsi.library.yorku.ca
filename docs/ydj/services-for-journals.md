@@ -2,7 +2,7 @@
 
 !!! info
 
-    **Last updated:** June 2026
+    **Last updated:** December 15, 2026
 
 This section outlines the division of labour between YDJ and your journal: what you must do, what YDJ must do, what YDJ cannot do for you, and what YDJ does as a complementary, non-core services.
 
@@ -47,6 +47,10 @@ Key elements of AODA for journal and website image content include:
 - Not using colour alone to convey meaning.
 
 Upon request, journal editors must provide readers with more accessible versions of site or journal content. Where possible, the Digital Publishing Librarian may support the editors in meeting any such requests.
+
+### Keep published articles online except when following proper procedures
+
+Articles and other journal content are considered part of the scholarly record as soon as they’re published. Once published, articles are indexed, read, and harvested. Unacknowledged inconsistencies caused by unilaterally unpublishing journal content may result in complications for authors, editors, and readers. Removing content without notification may damage the journal’s credibility. Therefore, if journals must change the scholarly record, they should follow the practices outlined in [Retraction, removal, and correction of published content](retractions).
 
 ### Publish reference lists for new content (journals receiving DOIs only)
 
@@ -141,7 +145,7 @@ The following are additional services provided by YDJ for the journals on reques
 
 ### Provide OJS training
 
-The Digital Publishing Librarian may offer personalized, on-demand training for most aspects of OJS usage. The first source for training on OJS for YDJ editors is _Getting on board with OJS 3.3: A guide for YDJ editors_, which includes referrals to PKP's official editorial training modules.
+The Digital Publishing Librarian may offer personalized, on-demand training for most aspects of OJS usage. The first source for training on OJS for YDJ editors is [Getting on board with OJS for YDJ editors](getting-on-board-with-ojs-35/), which includes referrals to PKP's official editorial training modules.
 
 Personalized training is mostly provided to new journal editors and editorial teams to supplement existing, self-guided training materials on specific topics. It may also be provided for editors who wish to change the journal's workflow in OJS and to take advantage of new modules. YDJ also maintains a public knowledge base called [OJS for YDJ](ojs-for-ydj.md) to supplement the official OJS documentation and to document local practices.
 
@@ -212,15 +216,15 @@ YDJ may provide Digital Object Identifiers (DOIs) for journals. DOIs are unique 
 
 ### Provide plagiarism screening
 
-YDJ has discounted access to the iThenticate plagiarism screening service via OCUL's CrossRef membership. Interested journal editors should should [contact YDJ](ydj-contact.md) with . Editors will need to sign a separate MoU specifically for access to iThenticate.
+YDJ has discounted access to the iThenticate plagiarism screening service via OCUL's CrossRef membership. Interested journal editors should [contact YDJ](ydj-contact.md). Editors will need to sign a separate MoU specifically for access to iThenticate.
 
 ### Publish reference lists for back file content (journals receiving DOIs only)
 
 For journals receiving DOIs with extensive back files and for inactive journals, YDJ may leverage Library staff as resources permit to extract and publish reference lists.
 
-### Digitize and ingest back files
+### Ingest back files
 
-YDJ supports journals that began life as print journals or on other electronic platforms. When such journals migrate to YDJ, YDJ may leverage Library staff as resources permit to digitize or upload back files.
+YDJ supports journals that began publishing in print on other electronic platforms. When such journals migrate to YDJ, YDJ will facilitate the bulk upload of backfiles. Journals are responsible for providing adequate, structured metadata and article galley files.
 
 ## Appendix A: Role of sponsoring bodies for student journals
 
