@@ -219,7 +219,7 @@ The **Primary Navigation Menu** contains links to the public-facing site content
 
 You can edit each menu by rearranging, adding, and removing menu items. Be careful when removing menu items, lest you make important parts of the website inaccessible to readers. Adding a new **Navigation Menu Item** creates a new page on the OJS site that can be added to a menu.
 
-You can read more about [Navigation settings](https://docs.pkp.sfu.ca/learning-ojs/en/settings-website#navigation) in Learning OJS 3.3.
+You can read more about navigation settings in [Learning OJS 3.5 for Journal Managers: Customize Navigation and Add New Pages](https://docs.pkp.sfu.ca/learning-ojs/journal-managers/en/appearance#navigation).
 
 !!! warning
 
