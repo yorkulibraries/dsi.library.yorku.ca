@@ -1,7 +1,7 @@
 # Getting on board with OJS
 !!! info
 
-    **Last updated:** August 25, 2026 for OJS 3.5.  All the time of writing, all new YDJ journals are created in 3.5 and new journals are being upgraded.
+    **Last updated:** December 17 for OJS 3.5.0-7
 
 This guide is designed to help new YDJ editors teach themselves how to use OJS, how to find additional help and documentation for OJS, how to set up their accounts, and how to configure journal settings for the first time or review existing journal settings. This guide is designed both for new editors of existing YDJ journals and for editors of journals new to YDJ.
     

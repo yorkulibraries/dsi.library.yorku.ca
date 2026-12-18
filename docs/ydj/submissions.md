@@ -334,3 +334,22 @@ To retrieve the contents of the original review request email:
 4. Click the blue arrow next to the date
 5. Click **View Email**
 6. Copy the relevant information and email it to the reviewer
+
+## Making sense of reviewer recommendations
+
+!!! info
+
+    **Last updated**: December 18, 2026 for OJS 3.5.0-7
+
+This section was created to address uncertainty editors have expressed on interpreting OJS’ reviewer recommendations, and to suggest a rubric for mapping these to editorial decisions. You may find it useful to add or adapt this mapping for the journal’s Review Guidelines (**Settings** > **Workflow** > **Reviewer Guidance**) to ensure that reviewers and editors are on the same page about what the recommendations and decisions mean. 
+
+It adapts material covered in [Learning OJS for Reviewers: Conduct a Review](https://docs.pkp.sfu.ca/learning-ojs/reviewer/en/#conduct-review) and [Learning OJS for Editors: Make an Editorial Decision](https://docs.pkp.sfu.ca/learning-ojs/editorial-workflow/en/review#make-decision). 
+
+| OJS reviewer recommendation | Meaning | Implied editorial decision |
+| --- | --- | --- |
+| Accept submission | This submission requires no further action from the author | Accept Submission |
+| Revisions required | This submission requires revisions from the author. The editor can decide whether those revisions are sufficient for acceptance without further peer review. | Request Revisions |
+| Resubmit for review | This submission requires revisions from the author. The editor should send these revisions for another round of peer review. | Request Revisions + Create New Review Round |
+| Resubmit elsewhere | The submission is not in scope for the journal. It should be declined for reasons of scope alone, with no reference to the quality of the article. | Decline Submission |
+| Decline submission | The submission has shortcomings too great or structural in nature to be resolved through revisions. It should be declined. | Decline Submission |
+| See comments | The recommendation does not fit under any of the above categories. | (per comments) |
