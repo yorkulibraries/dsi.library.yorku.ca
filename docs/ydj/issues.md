@@ -2,17 +2,17 @@
 
 !!! info
 
-    **Last updated:** September 29, 2021
+    **Last updated:** December 18, 2026 for OJS 3.5.0-7
 
 The issue is one of the key elements of OJS. All content must be assigned to an issue in order to be published.
 
-Even if you wish to use a continuous publication model in where you publish new submissions as soon as they are ready, you must assign the submissions to a published issue.
+Even if you wish to use a [continuous publication model](alternative-publication-models) in where you publish new submissions as soon as they are ready, you must assign the submissions to a published issue.
 
 ## Creating an issue
 
 !!! info
 
-    **Last updated:** July 26, 2021 for OJS 3.3
+    **Last updated:** December 18, 2026 for OJS 3.5.0-7
 
 1.  Click **Issue** > **Future Issues** > **Create Issue**
 2.  Enter the **Volume, Number, Year**, and **Title** information, as applicable to your journal
@@ -24,11 +24,17 @@ Even if you wish to use a continuous publication model in where you publish new 
 
 You can now assign articles to the issue, but it will not be published yet.
 
+As of OJS 3.5, you can now set the **Date Published** in advance of publication.
+
+!!! tip
+
+    Because the entire Description appears in the Archive, you should keep it short. It is not a good place to post an entire editorial.
+
 ## Publishing an issue
 
 !!! info
 
-    **Last updated:** July 26, 2021 for OJS 3.3
+    **Last updated:** December 18, 2026 for OJS 3.5.0-7
 
 1.  Click **Issue** > **Future Issues**
 2.  Click the small triangle to the left title of the issue you want to publish. You will now see several buttons below the title.
@@ -38,7 +44,7 @@ You can now assign articles to the issue, but it will not be published yet.
 
 !!! info
 
-    **Last updated:** July 26, 2021 for OJS 3.3
+    **Last updated:** December 18, 2026 for OJS 3.5.0-7
 
 1.  Click **Issue** > **Back Issues** > **\[issue\]**. This will show you the details about the issue, opening on the Table of Contents Tab
 2.  Click **Order**
@@ -48,7 +54,7 @@ You can now assign articles to the issue, but it will not be published yet.
 
 !!! info
 
-    **Last updated:** February 17, 2026 for OJS 3.3
+    **Last updated:** December 18, 2026 for OJS 3.5.0-7
 
 Your Current Issue is that issue that:
 
@@ -72,7 +78,7 @@ To manually set your current issue:
 
 !!! info
 
-    **Last updated:** July 20, 2020 for OJS 3.3.0.11
+    **Last updated:** December 18, 2026 for OJS 3.5.0-7
 
 1.  Click **Issue** > **Back Issues**
 2.  Click **Order**
@@ -84,7 +90,7 @@ The issue at the top of the list of issues does not automatically become your Cu
 
 !!! info
 
-    **Last updated:** July 28, 2025 for OJS 3.3 and 3.4
+    **Last updated:**  December 18, 2026 for OJS 3.5.0-7
 
 Never upload a PDF of your full issue as a submission. Instead, upload it as an _issue galley_.
 
