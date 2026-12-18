@@ -14,7 +14,9 @@ Preservation of text content is best achieved through [Scholars Portal Journals]
 
 YDJ strongly advises you to amend your author agreement to notify authors that their work will be harvested by and made available through Scholars Portal Journals. This is especially important for publications in which the author retains copyright. 
 
-Note on technical requirements: Scholars Portal requires that two OJS plugins be configured and maintained to enable harvesting; YDJ installs and maintains these plugins as a matter of course. If there are any technical difficulties, Scholars Portal and YDJ will work together to resolve them. 
+!!! note "Note on technical requirements"
+
+    Scholars Portal requires that two OJS plugins be configured and maintained to enable harvesting; YDJ installs and maintains these plugins as a matter of course. If there are any technical difficulties, Scholars Portal and YDJ will work together to resolve them.
 
 ## Preserving text content (subscription journals)
 
