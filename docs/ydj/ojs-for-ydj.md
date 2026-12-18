@@ -24,5 +24,6 @@ This guide has been created by Digital Publishing Librarian Tomasz Mrozewski. An
 - [Metrics](metrics)
 - [Accessibility](accessibility)
 - [Getting started with indexing](getting-started-with-indexing)
+- [Long-term preservation and access](preservation)
 - [Retraction, removal, and correction of published content](retractions)
 - [Configuring subscription settings](configuring-subscription-settings)

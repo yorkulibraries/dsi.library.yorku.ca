@@ -86,6 +86,7 @@ nav = [
           "ydj/metrics.md",
           "ydj/accessibility.md",
           "ydj/getting-started-with-indexing.md",
+          'ydj/preservation.md',
           "ydj/retractions.md",
           "ydj/configuring-subscription-settings.md"]},
       "ydj/ydj-contact.md"

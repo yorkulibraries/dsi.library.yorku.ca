@@ -1,5 +1,9 @@
 # Long-term preservation and access 
 
+!!! info
+
+    **Last updated**: December 18, 2026 for OJS 3.5.0-7
+
 Content published in YDJ is subject to York University Library’s [Digital Preservation Policy](https://www.library.yorku.ca/web/about-us/library-policies/digital-preservation-policy/). However, it is prudent for journals to have redundancy and to arrange long-term preservation and access through other channels. 
 
 As a rule, we encourage journals to sign a preservation agreement with [Scholars Portal](https://scholarsportal.info/), the digital service arm of Ontario Council of University Libraries (OCUL). However, details may vary for Open Access and toll-access (subscription) journals, and for text and media content. 
