@@ -2,11 +2,15 @@
 
 !!! info
 
-    **Last updated:** August 6, 2026
+    **Last updated:** December 18, 2026 for OJS 3.5.0-7
 
 ## Contents
 
 - [Introduction](#introduction)
+
+- [YDJ support for indexing](#ydj-support-for-indexing)
+
+- [Where to start](#where-to-start)
 
 	- [New journals](#new-journals)
 	- [Established journals](#established-journals)
@@ -47,7 +51,7 @@ This document should give editors an overview about where and how to get their j
 
 As a rule, editors should refer to the official instructions for the service provider; therefore, this guide does not attempt to duplicate those instructions. YDJ reviews this content periodically but 3<sup>rd</sup>-party services may change without notice. Please [contact YDJ](ydj-contact.md) if you have any questions about this content or to notify us of incorrect or outdated information.
 
-Many of the services listed require applications. You may also wish to consult PKP's [Index Application Guide](https://docs.pkp.sfu.ca/indexing-guide/en/) for more information about identifying venues for indexing and preparing applications. Successful applications often depend on the rigour of editorial practice and transparency about those practices, as well as having high-quality metadata. You should review PKP's [https://docs.pkp.sfu.ca/metadata-practices/en/](https://docs.pkp.sfu.ca/metadata-practices/en/) guide to learn more about producing quality metadata and then [contact YDJ](ydj-contact.md) if you have questions about applying better metadata practices to your own journal.
+Many of the services listed require applications. You may also wish to consult PKP's [Index Application Guide](https://docs.pkp.sfu.ca/indexing-guide/en/) for more information about identifying venues for indexing and preparing applications. Successful applications often depend on the rigour of editorial practice and transparency about those practices, as well as having high-quality metadata. You should review PKP's [Better Practices in Journal Metadata](https://docs.pkp.sfu.ca/metadata-practices/en/) guide to learn more about producing quality metadata and then [contact YDJ](ydj-contact.md) if you have questions about applying better metadata practices to your own journal.
 
 !!! note
 
@@ -57,6 +61,14 @@ Many of the services listed require applications. You may also wish to consult P
 	- **Repository/harvesting**: the full text of your articles is added to the repository, as well as the metadata. This means the readers may read the full text in that database, rather than on OJS. Requires signing a license with the vendor, who may remit royalties for it.
 	- **Database**: a generic term that covers both above.
 	- **Citation database**: primarily intended for impact reporting by tracking citations and providing bibliometrics, rather than for literature searches. Methods vary from database to database, so comparison of sources is useful.
+
+## YDJ support for indexing
+
+If capacity exists, YDJ may providing advice about where to get indexed and about specific requirements articulated by indexers. However, YDJ will not author or submit your application for indexing.
+
+YDJ is not party to journal's relationships and contracts with 3rd-party indexers, nor does it keep any record of such arrangements. If asked, YDJ _may_ be able to help fulfill technical requirements for indexing with specific platforms.
+
+## Where to start
 
 ### New journals
 
@@ -75,9 +87,11 @@ Then:
 
 1. [DOAJ](#directory-of-open-access-journals-doaj) (open access journals only)
 2. [Coalition Publica](#coalition-publicaerudit) (open access journals in the Humanities and Social Sciences only)
-3. Relevant disciplinary [Ebsco](#ebsco) and [ProQuest](#proquest) journals
+3. Relevant disciplinary [Ebsco](#ebsco) and [ProQuest](#proquest) databases
 4. [Scopus](#elsevierscopussciencedirect) and [Web of Science](#web-of-sciencejournal-citation-reports-jcr)
 5. [PsycInfo](#psycinfo) and [MEDLINE/PubMed](#medlinepubmed) (if appropriate)
+
+It may be difficult to determine definitively where your journal is indexed. One resource which may be helpful for this is the subscription product Ulrischsweb: Global Serials Directory ([York University access through Omni](https://ocul-yor.primo.exlibrisgroup.com/permalink/01OCUL_YOR/1qr9cef/alma991036278747205164)).
 
 ## Public/not-for-profit databases
 
@@ -107,10 +121,6 @@ The DOAJ guidelines have a lot of information about what could and should be on 
 Some of the information is technical and you will need to [contact YDJ](ydj-contact.md) for help.
 
 ### MEDLINE/PubMed
-
-!!! warning
-
-	*February 13, 2025:* as a public service of the US government, who knows what the current administration means for MEDLINE.
 
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
 
