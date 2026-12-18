@@ -2,6 +2,10 @@
 
 !!! info
 
+    YDJ is not taking on new journals in 2027. If you are interested in starting a new journal or migrating a journal to YDJ, please [contact YDJ](ydj-contact) in early 2028.
+
+!!! info
+
     **Last updated:** December 15, 2026
 
 This section outlines the division of labour between YDJ and your journal: what you must do, what YDJ must do, what YDJ cannot do for you, and what YDJ does as a complementary, non-core services.
