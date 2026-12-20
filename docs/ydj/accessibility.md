@@ -2,7 +2,7 @@
 
 !!! info
 
-    **Last updated:** September 24, 2021.
+    **Last updated:** December 20, 2026 for OJS 3.5.0-7
 
 As of January 1, 2021, all YDJ sites and article galleys published after January 1, 2012 must comply with the [_Accessibility for Ontarians with Disabilities Act_ (AODA)](https://www.ontario.ca/laws/statute/05a11).
 
@@ -12,11 +12,18 @@ The best starting point for making accessible, AODA compliant content in OJS is 
 
 You should also refer to the [Inclusive and Accessible Theming](https://docs.pkp.sfu.ca/designing-your-journal/en/inclusive-and-accessible-theming) guide to understand how to keep make and keep your OJS pages accessible.
 
-## Accessible styling in Word
+York University faculty and staff members can also follow the self-paced [Designing Accessible Word Documents](https://yulearn.yorku.ca/local/yulearn/learning_opportunity.php?id=1586) course through YU Learn.
 
 !!! info
 
-    **Last updated:** September 24, 2021
+    Under AODA, journals should be prepared to provide articles in more accessible formats upon reader request. Please [contact YDJ](ydj-contact) if you require guidance in responding to such requests.
+
+
+## Creating accessible articles in Word
+
+!!! info
+
+    **Last updated:** December 20, 2026
 
 One of the most important things you can do to make your article galleys accessible is to tag the title and headings in your article galley. This structures your document so that it can be parsed and browsed by readers using assistive technologies such as screen readers.
 
@@ -69,7 +76,7 @@ See also: [Customize or create new styles](https://support.microsoft.com/en-us/o
 
 !!! info
 
-    **Last updated:** August 20, 2025
+    **Last updated:** December 20, 2026
 
 Although doing article design and layout in Microsoft Word may not seem like a professional approach, there are significant advantages to using it:
 
