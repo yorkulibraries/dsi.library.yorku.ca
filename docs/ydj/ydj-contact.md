@@ -6,7 +6,7 @@
 
 For support with YDJ-related matters, contact:
 
-[Ted Belke](tbelke@yorku.ca)  
+[Ted Belke](mailto:tbelke@yorku.ca)  
 Digital Scholarship & Creative Technologies Librarian
 
 Tomasz Mrozewski (on sabbatical January 1 - December 31, 2027)  
